@@ -26,14 +26,14 @@ The wearable device sends sensor data to the application. The application classi
 ### Safety guide
 In real-time, the application detects an object and shows a dangerous situation by visualization.
 * Implementation result
-| Dataset : 64 hand pictures.
-| Class : thumb, index finger, middle finger, ring finger, pinky, palm, hand, backhand
-| Average loss : 3.6
+| Dataset : 64 hand pictures.<br/>
+| Class : thumb, index finger, middle finger, ring finger, pinky, palm, hand, backhand<br/>
+| Average loss : 3.6<br/>
 ![](https://postfiles.pstatic.net/MjAyMDA2MDRfMTY2/MDAxNTkxMjU2MzQwMjc1.qEWIF5YJe-5zSEVYTyhstk1ByVuCgChAU0AHyFAuEkAg.lWgTTGuL8eO8pshYZf90rfj83ASmLZZtJZ1JUvfzHQ4g.JPEG.lys984prms/loss.jpg?type=w966)
 * Process
 ![](https://postfiles.pstatic.net/MjAyMDA2MDRfNzgg/MDAxNTkxMjU1MzQxNjUw.cyWxViCroOPLrMO4ndrxRVosYLNGNOlLSrFE3QbmgOkg.cQVfpric_xBFZ-3p-KdcW7tKyJx9necRlUCIHWQqo70g.PNG.lys984prms/%EB%AC%BC%EC%B2%B4%EC%9D%B8%EC%8B%9D.png?type=w966)
-| The application has a trained model.
-| The model detects objects in captured images from a camera video.
-| Dangerous situations were drawn over the objects.
+| The application has a trained model.<br/>
+| The model detects objects in captured images from a camera video.<br/>
+| Dangerous situations were drawn over the objects.<br/>
 
 
