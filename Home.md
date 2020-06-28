@@ -1,6 +1,9 @@
 # I-care
 Child safety education & tracking application using intuitive visualization technology based on image recognition
 
+## Youtube
+https://youtu.be/JGGEoql6xys
+
 ## Motivation
 As recently children became Digitization, the edutech(education + technology) market is growing. To increase the interest of children, the application use intuitive visualization. And the application make possible parent can tracking children's status. So that the application can help education and care.
 
